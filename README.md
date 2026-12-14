@@ -1,23 +1,23 @@
-<h1>Python3 Web Scraper</h1>
+# Python Web Scraper
 
-<h2>How to use</h2>
+A small desktop web-scraping application built with Python and Tkinter.
+Enter a page URL in the application and select **Extract** to collect its
+page content.
 
-<p>
-  First install the library requirements in requirements.txt
-  <code>pip install -r requirements.txt</code>
-</p>
+## Repository layout
 
-<p>
-  Then open MainView.py file with Python3
-  <code>python MainView.py</code>
-</p>
+```text
+MainView.py          Tkinter application entry point
+core/                Page parsing and scraping logic
+resources/spider.png Application icon
+requirements.txt     Python dependencies
+```
 
-<p>
-  Put the URL that you want to scrap, in the URL text input and click 
-  the extract Button
-</p>
+## Setup and run
 
-<p>You will see something like this: </p>
-<img src="https://i.imgur.com/5PuW6OO.png">
+```bash
+python -m pip install -r requirements.txt
+python MainView.py
+```
 
-5e9yufJFLjug
+The application writes extracted text files to the current working directory.
